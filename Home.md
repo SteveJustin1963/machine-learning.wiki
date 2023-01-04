@@ -18,7 +18,69 @@ Some algorithms are faster at making predictions than others, which may be impor
 you will want to choose machine learning algorithms that are very fast and have low memory requirements. Some options you may want to consider include:
 
 ## Decision trees: 
-Decision trees are simple, interpretable models that can be used for both classification and regression tasks. They are fast to train and make predictions, and have low memory requirements.
+Decision trees are simple, interpretable models that can be used for both classification and regression tasks. They are fast to train and make predictions, and have low memory requirements. Decision trees are a type of supervised learning algorithm that can be used for classification and regression tasks. They work by building a tree-like model of decisions based on the features of the data. Each internal node in the tree represents a decision based on the value of a particular feature, and each leaf node represents a prediction or class label.
+
+To build a decision tree, the algorithm begins at the root node and splits the data into different groups based on the most important feature. The process is then repeated recursively on each subgroup until a leaf node is reached.
+
+Here is an example of pseudocode for a decision tree algorithm:
+```
+def build_tree(data, labels):
+  # If all the labels are the same, return the label
+  if labels.count(labels[0]) == len(labels):
+    return labels[0]
+
+  # If the data is empty, return the most common label
+  if len(data) == 0:
+    return most_common_label(labels)
+
+  # Choose the best feature to split on
+  best_feature = choose_best_feature(data)
+
+  # Create a new tree with the best feature as the root node
+  tree = {best_feature: {}}
+
+  # Split the data into subgroups based on the best feature
+  subgroups = split_data(data, best_feature)
+
+  # Recursively build the tree for each subgroup
+  for value, group in subgroups.items():
+    tree[best_feature][value] = build_tree(group, labels)
+
+  return tree
+
+def classify(tree, data):
+  # If the tree is a leaf node, return the label
+  if not isinstance(tree, dict):
+    return tree
+
+  # Get the value of the root node's feature
+  root_feature = next(iter(tree))
+  feature_value = data[root_feature]
+
+  # Recursively classify the data using the subtree corresponding to the feature value
+  subtree = tree[root_feature][feature_value]
+  return classify(subtree, data)
+
+```
+This pseudocode defines a function called "build_tree" that takes as input a dataset and a list of labels, and returns a decision tree. The function first checks if all the labels are the same, in which case it returns the label. If the data is empty, it returns the most common label. If neither of these conditions is met.
+
+To use the decision tree algorithm, you will need to implement the following helper functions:
+
+"choose_best_feature": This function takes a dataset as input and returns the index of the feature that is most useful for splitting the data. There are several ways to determine which feature is the best, such as using information gain or gini impurity.
+
+"split_data": This function takes a dataset and a feature index as input, and returns a dictionary of subgroups split on the value of the feature.
+
+"most_common_label": This function takes a list of labels as input and returns the label that appears most frequently in the list.
+
+Here is an example of how you might use the decision tree algorithm to classify a new sample:
+```
+# Build the decision tree using the training data
+tree = build_tree(train_data, train_labels)
+
+# Classify the new sample using the decision tree
+prediction = classify(tree, new_sample)
+```
+
 
 ## k-nearest neighbours: 
 The k-nearest neighbours algorithm is a simple, non-parametric method that can be used for both classification and regression. It makes predictions based on the majority class of the nearest training points, and is relatively fast to train and make predictions.
