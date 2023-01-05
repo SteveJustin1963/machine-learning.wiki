@@ -106,12 +106,37 @@ Classify new samples: To classify a new student based on their age, height, and 
 
 ## k-nearest neighbours: 
 The k-nearest neighbours algorithm is a simple, non-parametric method that can be used for both classification and regression. It makes predictions based on the majority class of the nearest training points, and is relatively fast to train and make predictions.
+the prediction for a given data point is based on the class of its nearest neighbors. The number of nearest neighbors to consider is determined by the parameter k. For classification, the predicted class for the data point is the most common class among the k nearest neighbors. For regression, the predicted value for the data point is the average of the values of the k nearest neighbors.
+
+The KNN algorithm is considered a non-parametric method, which means that it makes no assumptions about the underlying distribution of the data. It is a simple and flexible approach that can be used for both classification and regression tasks.
+
+One advantage of the KNN algorithm is that it is relatively fast to train, as it does not require any complex parameter fitting. It is also relatively fast to make predictions, as it only requires calculating the distances between the test data point and the training data points.
+
+However, the KNN algorithm can be sensitive to the choice of k and can be affected by the presence of outliers in the data. It can also perform poorly on high-dimensional data, as the distance between points can be dominated by a few dimensions that are unrelated to the target variable.
 
 ## Linear models: 
 Linear models, such as linear regression and logistic regression, are simple and fast to train and make predictions. They have low memory requirements and can handle integer data well.
 
+Linear models are a type of machine learning algorithm that make predictions based on a linear combination of input features. In the case of linear regression, the goal is to predict a continuous value (e.g. price of a house, weight of an object). In the case of logistic regression, the goal is to predict a binary outcome (e.g. whether an email is spam or not).
+
+Linear models are simple because they only make use of a linear combination of the input features, rather than using more complex non-linear functions. This makes them easier to understand and interpret, and also makes them faster to train and make predictions with.
+
+Linear models can handle integer data well because they do not require that the data be transformed in a particular way (e.g. by scaling or normalization). They can also handle large numbers of features and cases efficiently, making them suitable for use with large datasets.
+
+Linear models have low memory requirements because they only require that the coefficients of the linear combination be stored in memory, rather than the entire dataset. This makes them well-suited for use in resource-constrained environments, such as on mobile devices.
+
+In general, linear models are a good choice for simple, fast, and efficient prediction tasks, particularly when working with small datasets of integer data.
+
 ## Naive Bayes classifiers: 
 Naive Bayes classifiers are probabilistic models that are based on the assumption that the features of the data are independent of one another. They are simple, fast to train and make predictions, and have low memory requirements.
+
+Naive Bayes classifiers are a type of machine learning algorithm that are based on the concept of conditional probability. They are called "naive" because they make the simplifying assumption that the features of the data are independent of one another. This means that the probability of a feature occurring is not affected by the presence or absence of other features.
+
+Despite this strong assumption, Naive Bayes classifiers are often surprisingly effective, especially for simple classification tasks with a small number of features. They are fast to train and make predictions, and have low memory requirements, making them well-suited for use with small datasets.
+
+One advantage of Naive Bayes classifiers is that they are relatively simple to implement and can be trained and used with just a few lines of code. They are also robust to missing data and can handle a large number of features efficiently, making them suitable for use with high-dimensional datasets.
+
+In general, Naive Bayes classifiers are a good choice for simple classification tasks with small, integer datasets. However, it is important to keep in mind that the assumption of feature independence may not always hold, and in such cases, the performance of a Naive Bayes classifier may be less accurate compared to other algorithms.
 
 It is important to note that the choice of algorithm will depend on the specific characteristics of your data and the task you are trying to solve. You may need to try out several algorithms to find the one that works best for your particular situation.
 
