@@ -140,3 +140,10 @@ In general, Naive Bayes classifiers are a good choice for simple classification 
 
 It is important to note that the choice of algorithm will depend on the specific characteristics of your data and the task you are trying to solve. You may need to try out several algorithms to find the one that works best for your particular situation.
 
+## Ref
+- https://scikit-learn.org/stable/modules/tree.html
+- https://en.wikipedia.org/wiki/Decision_tree_learning
+- https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm
+- https://en.wikipedia.org/wiki/Linear_model
+- https://www.spiceworks.com/tech/artificial-intelligence/articles/linear-regression-vs-logistic-regression/
+- https://en.wikipedia.org/wiki/Naive_Bayes_classifier, https://www.youtube.com/watch?v=H3EjCKtlVog
