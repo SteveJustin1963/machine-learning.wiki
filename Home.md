@@ -12,10 +12,8 @@ Some algorithms require a large amount of memory to store data and model paramet
 ## Prediction time: 
 Some algorithms are faster at making predictions than others, which may be important if you need to make predictions in real-time on a low-power computer.
 
-## Accuracy: Of course, you will also want to consider the accuracy of the algorithm, as well as its ability to generalise to new data.
-
-## For a low-power computer with an 8-bit CPU such as the Z80, and a 4 MHz clock speed, 
-you will want to choose machine learning algorithms that are very fast and have low memory requirements. Some options you may want to consider include:
+## Accuracy: 
+Of course, you will also want to consider the accuracy of the algorithm, as well as its ability to generalise to new data. For a low-power computer with an 8-bit CPU such as the Z80, and a 4 MHz clock speed, you will want to choose machine learning algorithms that are very fast and have low memory requirements. Some options you may want to consider include:
 
 ## Decision trees: 
 Decision trees are simple, interpretable models that can be used for both classification and regression tasks. They are fast to train and make predictions, and have low memory requirements. Decision trees are a type of supervised learning algorithm that can be used for classification and regression tasks. They work by building a tree-like model of decisions based on the features of the data. Each internal node in the tree represents a decision based on the value of a particular feature, and each leaf node represents a prediction or class label.
