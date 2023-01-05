@@ -80,6 +80,28 @@ tree = build_tree(train_data, train_labels)
 # Classify the new sample using the decision tree
 prediction = classify(tree, new_sample)
 ```
+## example problem that you can solve using a decision tree with integer data:
+
+Suppose you have a dataset of students with three features:
+
+Age (integer, in years)
+Height (integer, in centimeters)
+Weight (integer, in kilograms)
+The task is to predict whether a student is male or female based on their age, height, and weight.
+
+You can build a decision tree to solve this problem as follows:
+
+Collect and preprocess the data: Collect a dataset of student ages, heights, and weights, along with labels indicating the student's gender. You may need to clean and organize the data before you can use it to train the decision tree.
+
+Choose the best feature to split on: At each node of the decision tree, you will need to choose the feature that is most useful for splitting the data. You could use information gain or gini impurity to determine which feature is the best.
+
+Split the data: Once you have chosen the best feature, you can split the data into subgroups based on the value of the feature. For example, if you choose height as the best feature, you could split the data into two subgroups: students with height less than or equal to the median height, and students with height greater than the median height.
+
+Build the tree: You can then recursively build the decision tree by repeating steps 2 and 3 on each subgroup until all the data is classified.
+
+Classify new samples: To classify a new student based on their age, height, and weight, you can simply follow the decision tree starting at the root node, and making a decision at each internal node based on the value of the chosen feature. The final decision (male or female) is made at the leaf node.
+
+
 
 
 ## k-nearest neighbours: 
